@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Grace Guan</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Grace Guan is a machine learning engineer at Stripe working on fraud and abuse prevention, with a Stanford PhD.">
+<meta name="theme-color" content="#d6e0cd">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://guanzgrace.github.io/">
+<meta property="og:title" content="Grace Guan">
+<meta property="og:description" content="Machine learning engineer at Stripe, preventing fraud and abuse. Stanford PhD in market design.">
+<meta property="og:image" content="https://guanzgrace.github.io/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Grace Guan, machine learning engineer at Stripe">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--bg:#d6e0cd;--box:#fff;--ink:#252b23;--text:#50584c;--soft:#687263;--line:#dce5d5;--under:#93ab82;--tint:#eaf0e5}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:16px;background:var(--bg);color:var(--text);font:14.5px/1.5 "Instrument Sans",system-ui,sans-serif}
+main{width:100%;max-width:760px;background:var(--box);border:1px solid var(--line);border-radius:10px;padding:clamp(24px,4vw,36px) clamp(20px,5vw,40px)}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}
+h1,h3,b,a{color:var(--ink)}
+h1{font-size:22px;line-height:1.2;font-weight:600;letter-spacing:-.01em}
+h2,h3{font-size:inherit}h3{font-weight:600}
+section{display:grid;grid-template-columns:72px minmax(0,1fr);gap:4px 20px;margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+h2{color:var(--soft);font-weight:500}
+b{font-weight:600}
+section p+p{margin-top:9px}
+li+li{margin-top:9px}
+header p{margin-top:9px;color:var(--ink)}
+.tight h3,.tight p{display:inline}.tight h3::after{content:". "}.tight li+li{margin-top:5px}
+a{text-decoration-color:var(--under);text-decoration-thickness:2px;text-underline-offset:.22em}a:hover{text-decoration-color:currentColor}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+#links ul{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 20px}#links li{margin:0}
+#match{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;border-bottom:2px dotted var(--under)}
+#pop{position:absolute;z-index:1;width:224px;padding:14px 16px 12px;background:var(--box);border:1px solid var(--under);border-radius:10px;box-shadow:0 6px 24px #252b2322;font-size:13px;line-height:1.35;text-align:center;pointer-events:none}#pop[hidden]{display:none}#pop svg{display:block;width:100%;margin-bottom:8px}
+@media(max-width:520px){body{font-size:15px}section{grid-template-columns:minmax(0,1fr)}#links li:first-child{width:100%}#links a{display:inline-block;padding-block:8px}}
+</style></head><body>
+<main>
+<header><h1>Grace Guan</h1>
+<p>I’m a machine learning engineer at <b>Stripe</b>, where I use ML, agents, and data to prevent fraud and abuse.</p>
+<p>Previously, I received my PhD from <b>Stanford</b> in 2025, where I worked with <a href="https://web.stanford.edu/~iashlagi/">Itai Ashlagi</a> and Nobel laureate <a href="https://marketdesigner.blogspot.com/2025/10/grace-guan-defends-her-dissertation-at.html">Al&nbsp;Roth</a> on using ML to solve matching problems.</p></header>
+<section><h2><button id="match" type="button" aria-describedby="pop">Matching</button></h2><ul>
+<li><h3>Deceased donor kidneys</h3><p>I built ML models that flag hard-to-place kidneys early (<a href="https://neurips.cc/virtual/2022/60042">NeurIPS 2022 workshop spotlight</a>, <a href="https://doi.org/10.1016/j.xkme.2026.101276">Kidney Medicine 2026</a>) and tested them in a pilot with 15+ organ procurement organizations. Predictions reduced the time coordinators took to evaluate a kidney, but didn’t change whether they expedited it. I also built a kidney allocation simulator to design and test new policies.</p></li>
+<li><h3>Rides at Lyft</h3><p>I designed and implemented matching algorithm changes that improved driver utilization by about 1%, measured with switchback experiments.</p></li>
+</ul></section>
+<section class="tight"><h2>Projects</h2><ul>
+<li><h3><a href="https://github.com/guanzgrace/ai-psychosis-distillation">Chatbot sycophancy</a></h3><p>A small evaluation of whether LLMs validate users’ delusions.</p></li>
+<li><h3><a href="https://github.com/guanzgrace/transformer-from-scratch">Transformer from scratch</a></h3><p>GPT-2 built in PyTorch.</p></li>
+</ul></section>
+<section class="tight"><h2>Earlier</h2><ul>
+<li><h3>Predicting patient volume</h3><p>Time series models for a pediatric clinic (<a href="https://proceedings.mlr.press/v106/guan19a.html">MLHC 2019</a>).</p></li>
+<li><h3><a href="https://guanzgrace.github.io/stretch">Stretch Reminder</a></h3><p>A Chrome extension that reached 1,000+ daily users.</p></li>
+<li><h3>Internships</h3><p>Lyft, DeepMind, Google, and Two Sigma.</p></li>
+</ul></section>
+<section id="links"><h2>Contact</h2><ul><li>gzguan at stanford dot edu</li><li><a href="https://www.linkedin.com/in/guanzgrace">LinkedIn</a></li><li><a href="https://github.com/guanzgrace">GitHub</a></li><li><a href="https://scholar.google.com/citations?user=xcJ3x40AAAAJ&amp;hl=en">Google Scholar</a></li></ul></section>
+</main>
+<div id="pop" role="tooltip" hidden><svg viewBox="0 0 190 116" aria-hidden="true"></svg>A stable match: no two would both rather have each other.</div>
+<script>
+{
+// Point at "matching" to see a real stable matching form by deferred acceptance (Gale and Shapley, 1962).
+const N=5,ids=[...Array(N).keys()],btn=document.getElementById('match'),pop=document.getElementById('pop'),svg=pop.firstElementChild,y=i=>10+i*24;
+let timer;
+const shuffle=()=>{const a=[...ids];for(let i=N-1;i;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function match(left,right){
+  const held=Array(N).fill(null),next=Array(N).fill(0),free=[...ids],steps=[];
+  while(free.length){
+    const c=free.shift(),s=left[c][next[c]++],old=held[s];
+    if(old===null||right[s].indexOf(c)<right[s].indexOf(old)){held[s]=c;if(old!==null)free.push(old)}else free.push(c);
+    steps.push({held:[...held],offer:[c,s]});
+  }
+  return steps;
+}
+function draw(held,offer){
+  const line=(c,s,extra)=>`<path d="M12 ${y(c)}C95 ${y(c)} 95 ${y(s)} 178 ${y(s)}" fill="none" stroke="#93ab82" ${extra}/>`;
+  svg.innerHTML=held.map((c,s)=>c===null?'':line(c,s,'stroke-width="2.5"')).join('')
+    +(offer&&held[offer[1]]!==offer[0]?line(...offer,'stroke-width="1.5" stroke-dasharray="3 4"'):'')
+    +ids.map(i=>`<circle cx="12" cy="${y(i)}" r="7" fill="${held.includes(i)?'#4f6b3f':'#c3d1b8'}"/><circle cx="178" cy="${y(i)}" r="7" fill="${held[i]!==null?'#4f6b3f':'#c3d1b8'}"/>`).join('');
+}
+function show(){
+  if(!pop.hidden)return;
+  pop.hidden=false;
+  const b=btn.getBoundingClientRect(),w=document.documentElement.clientWidth;
+  pop.style.left=Math.max(8,Math.min(w-pop.offsetWidth-8,b.left+b.width/2-pop.offsetWidth/2))+scrollX+'px';
+  const up=b.top-pop.offsetHeight-10,side=document.querySelector('main').getBoundingClientRect().left-pop.offsetWidth-12;
+  pop.style.top=(up>4?up:b.bottom+10)+scrollY+'px';
+  if(side>=8){pop.style.left=side+scrollX+'px';pop.style.top=Math.max(8,b.top+b.height/2-pop.offsetHeight/2)+scrollY+'px'} // room beside the box: cover no text
+  const steps=match(ids.map(shuffle),ids.map(shuffle));
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return draw(steps.at(-1).held);
+  draw(Array(N).fill(null));
+  let n=0;const tick=()=>{draw(steps[n].held,steps[n].offer);if(++n<steps.length)timer=setTimeout(tick,170)};timer=setTimeout(tick,250);
+}
+function hide(){clearTimeout(timer);pop.hidden=true}
+btn.addEventListener('pointerenter',show);btn.addEventListener('focus',show);btn.addEventListener('click',show);
+btn.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')hide()});btn.addEventListener('blur',hide);
+document.addEventListener('pointerdown',e=>{if(e.target!==btn)hide()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+}
+</script></body></html>
