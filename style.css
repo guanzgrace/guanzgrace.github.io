@@ -1,0 +1,273 @@
+:root {
+  color-scheme: light;
+  --sage: #d6e0cd;
+  --sage-line: #dce5d5;
+  --sage-mid: #93ab82;
+  --sage-deep: #4f6b3f;
+  --white: #fff;
+  --heading: #252b23;
+  --text: #50584c;
+  --label: #687263;
+}
+
+/* Page */
+
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+  padding: 16px;
+  background: var(--sage);
+  color: var(--text);
+  font: 14.5px/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+main {
+  width: 100%;
+  max-width: 760px;
+  padding: clamp(24px, 4vw, 36px) clamp(20px, 5vw, 40px);
+  background: var(--white);
+  border: 1px solid var(--sage-line);
+  border-radius: 10px;
+}
+
+/* Text */
+
+h1,
+h2,
+h3,
+p,
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+h1,
+h3,
+b,
+a {
+  color: var(--heading);
+}
+
+h1 {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+h2,
+h3 {
+  font-size: inherit;
+}
+
+h2 {
+  color: var(--label);
+  font-weight: 500;
+}
+
+h3,
+b {
+  font-weight: 600;
+}
+
+a {
+  text-decoration-color: var(--sage-mid);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.22em;
+}
+
+a:hover {
+  text-decoration-color: currentColor;
+}
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Intro */
+
+header p {
+  margin-top: 9px;
+  color: var(--heading);
+}
+
+/* Sections: label on the left, list on the right */
+
+section {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  gap: 4px 20px;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--sage-line);
+}
+
+li + li {
+  margin-top: 9px;
+}
+
+/* Compact sections put each title and description on one line */
+
+.compact li + li {
+  margin-top: 5px;
+}
+
+.compact h3,
+.compact p {
+  display: inline;
+}
+
+.compact h3::after {
+  content: ". ";
+}
+
+/* Contact */
+
+.contact ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 20px;
+}
+
+.contact li {
+  margin: 0;
+}
+
+/* Matching label and pop-up */
+
+#matching-label {
+  padding: 0;
+  background: none;
+  border: 0;
+  border-bottom: 2px dotted var(--sage-mid);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+#matching-popup {
+  position: absolute;
+  z-index: 1;
+  width: 304px;
+  padding: 12px;
+  background: var(--white);
+  border: 1px solid var(--sage-mid);
+  border-radius: 10px;
+  box-shadow: 0 6px 24px #252b2322;
+  color: var(--heading);
+  font-size: 13px;
+  line-height: 1.4;
+  text-align: center;
+  pointer-events: none;
+}
+
+#matching-popup[hidden] {
+  display: none;
+}
+
+#matching-popup svg {
+  display: block;
+  width: 100%;
+}
+
+#matching-popup p {
+  min-height: 2.8em; /* room for two lines, so the box never changes size */
+  margin-top: 8px;
+  text-wrap: balance;
+}
+
+/* Matching graphic */
+
+#matching-popup text {
+  fill: var(--heading);
+  font-size: 12px;
+  font-weight: 600;
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+
+#matching-popup .label,
+#matching-popup .sign {
+  fill: var(--label);
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.match,
+.refusal {
+  fill: none;
+  stroke: var(--sage-deep);
+  stroke-width: 2.5;
+}
+
+.refusal {
+  stroke: var(--sage-mid);
+  stroke-width: 2;
+  stroke-dasharray: 3 4;
+}
+
+.person circle {
+  fill: var(--sage);
+}
+
+.person.matched circle {
+  fill: var(--sage-deep);
+}
+
+#matching-popup .person.matched text {
+  fill: var(--white);
+}
+
+.choice rect {
+  fill: none;
+}
+
+.choice.chosen rect {
+  fill: var(--sage);
+}
+
+#matching-popup .choice.refused text {
+  fill: var(--label);
+  font-weight: 400;
+}
+
+.choice path {
+  stroke: var(--label);
+  stroke-width: 1.5;
+}
+
+/* Phones */
+
+@media (max-width: 520px) {
+  body {
+    font-size: 15px;
+  }
+
+  section {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .contact li:first-child {
+    width: 100%;
+  }
+
+  .contact a {
+    display: inline-block;
+    padding-block: 8px;
+  }
+}
